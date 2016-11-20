@@ -33,4 +33,4 @@ git merge upstream/NAME_OF_CURRENT_BRANCH
 At this point, your local current branch is up to date with (**sleepy-hacks/NAME_OF_CURRENT_BRANCH**). You can push, and send pull requests.
 
 
-**Note**: Whenever you want to be up to date, run the last 2 commands. And always make sure you are doing this while you are on development branch. You can check which branch you are on by running 'git status'.
+**Note**: Whenever you want to be up to date, run the last 2 commands. Always make sure you are doing this while you are on development branch. You can check which branch you are on by running 'git status'.
