@@ -15,3 +15,8 @@ These aren't the only materials out there, but they're the official resources fr
 
 - [ASP.Net MVC docs](https://docs.microsoft.com/en-us/aspnet/core/mvc/overview)
 - [Learning Entity Framework](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/intro)
+
+
+### Useful links
+
+- [Rolling back EF](https://github.com/aspnet/EntityFramework/issues/1465)
