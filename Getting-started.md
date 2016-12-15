@@ -16,6 +16,9 @@ These aren't the only materials out there, but they're the official resources fr
 - [ASP.Net MVC docs](https://docs.microsoft.com/en-us/aspnet/core/mvc/overview)
 - [Learning Entity Framework](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/intro)
 
+- [x-Unit unit testing framework](https://xunit.github.io/docs/getting-started-dotnet-core.html)
+- [Integration test sample](https://docs.microsoft.com/en-us/aspnet/core/testing/integration-testing)
+
 
 ### Useful links
 
